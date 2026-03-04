@@ -1,0 +1,79 @@
+body { 
+ margin: 0; 
+ font-family: system-ui, -apple-system, sans-serif; 
+ background: linear-gradient(180deg, #fff0f6, #ffe3ec); 
+ color: #d6336c; 
+ text-align: center; 
+ overflow: hidden; 
+}
+ 
+.page { 
+ display: none; 
+ padding: 30px; 
+}
+ 
+.page.active { 
+ display: block; 
+}
+ 
+h1, h2 { 
+ margin-top: 40px; 
+}
+ 
+button { 
+ background: #ff4d88; 
+ color: white; 
+ border: none; 
+ padding: 15px 32px; 
+ border-radius: 30px; 
+ font-size: 18px; 
+}
+ 
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 70px);
+  gap: 15px;
+  justify-content: center;
+  margin-top: 30px;
+}
+ 
+.card {
+  width: 70px;
+  height: 70px;
+  background: white;
+  border-radius: 14px;
+  font-size: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+ 
+video {
+  width: 90%;
+  border-radius: 20px;
+}
+ 
+.love-text {
+  font-size: 22px;
+  line-height: 1.6;
+  margin-top: 30px;
+}
+ 
+/* ❤️ СЕРДЕЧКИ */
+#hearts span {
+  position: fixed;
+  bottom: -20px;
+  animation: fly 6s linear infinite;
+  font-size: 22px;
+  opacity: 0.7;
+}
+ 
+@keyframes fly {
+  from {
+    transform: translateY(0) scale(1);
+  }
+  to {
+    transform: translateY(-120vh) scale(1.6);
+    opacity: 0;
+  }
+}

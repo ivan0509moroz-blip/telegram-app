@@ -1,0 +1,62 @@
+<!DOCTYPE html> 
+<html lang="ru"> 
+<head> 
+ <meta charset="UTF-8"> 
+ <title>Для Таси ❤️</title> 
+ 
+ <!-- Telegram Mini App --> 
+ <script src="https://telegram.org/js/telegram-web-app.js"></script> 
+ 
+ <link rel="stylesheet" href="style.css"> 
+</head> 
+<body> 
+ 
+<!-- ❤️ Летающие сердечки --> 
+<div id="hearts"></div> 
+ 
+<!-- СТРАНИЦЫ --> 
+ 
+<div id="page-start" class="page active"> 
+ <h1>Привет, Тася 💕</h1> 
+ <p>Я сделал это специально для тебя</p> 
+ <button onclick="goToGame()">Начать игру →</button> 
+</div> 
+ 
+<div id="page-game" class="page"> 
+ <h2>Тася, найди 6 пар 💖</h2> 
+ <div class="grid" id="game"></div> 
+</div> 
+ 
+<div id="page-video" class="page"> 
+  <h2>Наши моменты, Тася 🎥</h2>
+ 
+  <!-- Замени на свои видео -->
+  <video controls>
+    <source src="video1.mp4" type="video/mp4">
+  </video>
+ 
+  <br><br>
+  <button onclick="goToLove()">Дальше →</button>
+</div>
+ 
+<div id="page-love" class="page">
+  <h1>Тася, я люблю тебя ❤️</h1>
+  <div class="love-text">
+    Тася, я люблю тебя за твою улыбку.<br><br>
+    За твой смех.<br><br>
+    За твою душу.<br><br>
+ 
+    Ты — моё счастье,<br>
+    мой дом,<br>
+    моя любовь.<br><br>
+ 
+    Я выбираю тебя каждый день.<br>
+    Сегодня.<br>
+    Завтра.<br>
+    И всегда. ❤️
+  </div>
+</div>
+ 
+<script src="app.js"></script>
+</body>
+</html>
